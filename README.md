@@ -60,6 +60,34 @@ Finally, verify the new endpoint is working by trying it out by going to the `/d
 🚀 Congratulations, through the exercise, you haven't only used copilot to generate code but also done it in an interactive and fun way! You can use GitHub Copilot to not only generate code, but write documentation, test your applications and more.
 
 
+## Running the tests
+
+This repository includes unit tests that run with pytest. Minimal steps to run the test suite locally are listed below.
+
+1. Create and activate a virtual environment (Unix/macOS):
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+```
+
+2. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the tests:
+
+```bash
+python -m pytest -q
+```
+
+Notes:
+- In some environments (for example Codespaces) a project virtual environment may already be set up. In that case use the project Python executable (for example `./.venv/bin/python`) instead of `python`.
+- To run tests in CI (GitHub Actions) reproduce the same steps in your workflow: use `actions/setup-python`, install dependencies with `pip install -r requirements.txt`, then run `python -m pytest -q`.
+
+
 
 # Legal Notices
 
